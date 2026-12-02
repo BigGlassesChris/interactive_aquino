@@ -236,6 +236,16 @@ main {
     width: 50%;
 }
 
+/* YOUTUBE VIDEO THUMBNAIL */
+
+.entry iframe {
+    display: block;
+    width: 80%;
+    aspect-ratio: 16/9;
+    height: auto;
+    margin: 3% auto;
+    border: none;
+}
 
 /* FOOTER */
 
